@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TVT-tukisivusto – demo</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header>
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <h1>TVT-tukisivusto (demo)</h1>
+            <p>
+              Vinkkipankki + toimintamallit + tietosuoja/työkalut — yksi näkymä
+              opettajalle
+            </p>
+          </div>
+        </div>
+        <div class="top-actions">
+          <button class="btn" id="btnPrint">Tulosta / PDF</button>
+          <button class="btn primary" id="btnOpenMiniApp">
+            Tietosuoja-tsekki (minisovellus)
+          </button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="card">
+          <h2>Mistä apua juuri nyt?</h2>
+          <p>
+            Valitse teema tai hae nopeasti. Tavoite: löydät oikean vastauksen
+            alle minuutissa.
+          </p>
+          <div class="search">
+            <input
+              id="search"
+              type="search"
+              placeholder="Hae: varaus, iPad, sovellus, tietosuoja, lisenssi, arviointi…"
+            />
+            <button class="btn" id="btnSearch">Hae</button>
+          </div>
+          <div style="margin-top: 10px; color: var(--muted); font-size: 12px">
+            Esimerkki: “uusi sovellus” → tietosuoja-tsekki + yhteyshenkilö.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="kpi">
+            <div class="pill">
+              <div class="label">Laitteet</div>
+              <div class="value">iPad 1:1 / kärry / luokkalaite</div>
+            </div>
+            <div class="pill">
+              <div class="label">Varaukset</div>
+              <div class="value">Linkki kalenteriin</div>
+            </div>
+            <div class="pill">
+              <div class="label">Hyväksytyt sovellukset</div>
+              <div class="value">Lista + käyttöehdot</div>
+            </div>
+            <div class="pill">
+              <div class="label">Koulutus</div>
+              <div class="value">10–15 min mikrovinkit</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="section-title">
+        <h2>Teemat</h2>
+        <span>Esimerkiksi Pieksämäen koulu</span>
+      </div>
+
+      <section class="grid" id="tiles">
+        <a class="tile" data-open="ecosystem" data-theme="ecosystem" href="#">
+          <h3>Laitteet & sovellukset</h3>
+          <p>
+            Ekosysteemi, oppimismaisema: mitä löytyy, missä on, miten varaan.
+          </p>
+          <div class="tag"><span class="dot"></span>Teemat 1–2</div>
+        </a>
+
+        <a class="tile" data-open="culture" data-theme="culture" href="#">
+          <h3>Toimintakulttuuri & osaaminen</h3>
+          <p>
+            Yhteiset pelisäännöt, kokeilukulttuuri, “riittävän hyvä” digikäyttö.
+          </p>
+          <div class="tag"><span class="dot"></span>Teemat 3–4</div>
+        </a>
+
+        <a class="tile" data-open="privacy" data-theme="privacy" href="#">
+          <h3>Tietosuoja & lisenssit</h3>
+          <p>
+            Protokolla: ennen uutta sovellusta. Riskitasot A–D + yhteyshenkilöt.
+          </p>
+          <div class="tag"><span class="dot"></span>Teemat 5–6</div>
+        </a>
+
+        <a class="tile" data-open="planning" data-theme="planning" href="#">
+          <h3>Opetuksen suunnittelu (mallit)</h3>
+          <p>Valmiit “reseptit”: kesto, tavoite, laitteet, tietosuojataso.</p>
+          <div class="tag"><span class="dot"></span>Teemat 5–6</div>
+        </a>
+
+        <a class="tile" data-open="quality" data-theme="quality" href="#">
+          <h3>Arviointi & laatu</h3>
+          <p>Miten mittaan vaikutusta kevyesti? Mikä on toimiva minimilaatu?</p>
+          <div class="tag"><span class="dot"></span>Teemat 7–8</div>
+        </a>
+
+        <a class="tile" data-open="time" data-theme="time" href="#">
+          <h3>Aikaa kehittymiselle</h3>
+          <p>10–15 min mikrokoulutukset, yhteissuunnittelu, priorisointi.</p>
+          <div class="tag"><span class="dot"></span>Teemat 7–8</div>
+        </a>
+      </section>
+
+      <div class="row">
+        <div class="card">
+          <h3 style="margin: 0 0 6px; font-size: 15px">Muistettavaa</h3>
+          <ul style="margin: 0 0 0 18px; color: var(--muted)">
+            <li>Laitteet varataan etukäteen → suunnittelu säästää aikaa.</li>
+            <li>
+              Tietosuoja ja lisenssit asettavat reunaehdot (etenkin
+              kirjautuminen & henkilötiedot).
+            </li>
+            <li>
+              Asenteet: kaikki eivät lähde samaa vauhtia — yhteinen linja
+              auttaa.
+            </li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin: 0 0 6px; font-size: 15px">
+            Tuki & yhteyshenkilöt
+          </h3>
+          <div style="color: var(--muted); font-size: 13px">
+            <div>
+              TVT-vastaava: <strong>Teuvo Vastaava</strong> •
+              <span>teuvo.vastaava@kaupunki.fi</span>
+            </div>
+            <div>
+              IT-tuki: <strong>Tuija Tukija</strong> • <span>[kanava]</span>
+            </div>
+            <div>
+              Tietosuoja: <strong>ks. Teuvo Vastaava</strong> •
+              <span>[kanava]</span>
+            </div>
+          </div>
+          <div style="margin-top: 10px">
+            <button class="btn primary" id="btnOpenMiniApp2">
+              Avaa tietosuoja-tsekki
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        Tässä on yksi ehdotus prototyypiksi. Sisältöjä, ulkoasua yms. voi
+        helposti muokata html,css.
+      </footer>
+    </div>
+
+    <!-- Modal -->
+    <div class="backdrop" id="backdrop" aria-hidden="true">
+      <div
+        class="modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <div class="modal-head">
+          <h2 id="modalTitle">Otsikko</h2>
+          <button class="x" id="btnClose" aria-label="Sulje">✕</button>
+        </div>
+        <div class="modal-body" id="modalBody"></div>
+      </div>
+    </div>
+    <script src="demo.js"></script>
+  </body>
+</html>
